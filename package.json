@@ -1,0 +1,14 @@
+{
+  "name": "lamp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "01-ai.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "openai": "^7.4.0"
+  }
+}
